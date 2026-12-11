@@ -8,19 +8,19 @@
 
 1. Используя директорию [help](./help) внутри этого домашнего задания, запущена связка prometheus-grafana.
 
-![1_1_1](https://github.com/expgt/net-fops-hw-16-1/blob/main/18_2_1_1_1.png)
+![1_1_1](https://github.com/expgt/net-fops-hw-18-2/blob/main/18_2_1_1_1.png)
 
 2. Выполнен вход в веб-интерфейс grafana, используя авторизационные данные, указанные в манифесте docker-compose.
 
-![1_1_2](https://github.com/expgt/net-fops-hw-16-1/blob/main/18_2_1_1_2.png)
+![1_1_2](https://github.com/expgt/net-fops-hw-18-2/blob/main/18_2_1_1_2.png)
 
 3. Подключен поднятый prometheus, как источник данных.
 
-![1_1_3](https://github.com/expgt/net-fops-hw-16-1/blob/main/18_2_1_1_3.png)
+![1_1_3](https://github.com/expgt/net-fops-hw-18-2/blob/main/18_2_1_1_3.png)
 
 4. Скриншот веб-интерфейса grafana со списком подключенных Datasource.
 
-![1_1_4](https://github.com/expgt/net-fops-hw-16-1/blob/main/18_2_1_1_4.png)
+![1_1_4](https://github.com/expgt/net-fops-hw-18-2/blob/main/18_2_1_1_4.png)
 
 ## Задание 2
 
@@ -64,14 +64,14 @@ node_filesystem_avail_bytes{mountpoint="/", fstype!~"tmpfs|fuse.lxcfs|squashfs|v
 
 Скриншот получившейся Dashboard.
 
-![1_2](https://github.com/expgt/net-fops-hw-16-1/blob/main/18_2_1_2.png)
+![1_2](https://github.com/expgt/net-fops-hw-18-2/blob/main/18_2_1_2.png)
 
 ## Задание 3
 
 1. Созданы для каждой Dashboard подходящее правило alert
 2. Скриншот итоговой Dashboard.
 
-![1_3](https://github.com/expgt/net-fops-hw-16-1/blob/main/18_2_1_3.png)
+![1_3](https://github.com/expgt/net-fops-hw-18-2/blob/main/18_2_1_3.png)
 
 
 ## Задание 4
@@ -79,7 +79,7 @@ node_filesystem_avail_bytes{mountpoint="/", fstype!~"tmpfs|fuse.lxcfs|squashfs|v
 1. Произведено сохранение созданного Dashboard. Для этого в настройках Dashboard, выбрано в боковое меню «JSON MODEL». Далее скопировно отображаемое json-содержимое в отдельный файл и файл сохранен.
 2. Листинг сохраненного файла.
 
-[Dashboard_file](https://github.com/expgt/net-fops-hw-16-1/blob/main/dashboard.json)
+[Dashboard_file](https://github.com/expgt/net-fops-hw-18-2/blob/main/dashboard.json)
 
 ---
 
@@ -97,12 +97,12 @@ node_filesystem_avail_bytes{mountpoint="/", fstype!~"tmpfs|fuse.lxcfs|squashfs|v
 
 Скриншот итоговой Dashboard.
 
-![2_1](https://github.com/expgt/net-fops-hw-16-1/blob/main/18_2_2_1.png)
+![2_1](https://github.com/expgt/net-fops-hw-18-2/blob/main/18_2_2_1.png)
 
 Создан канал нотификации Telegram, отправлены тестовые события.
 
-![2_2_1](https://github.com/expgt/net-fops-hw-16-1/blob/main/18_2_2_2_1.png)
+![2_2_1](https://github.com/expgt/net-fops-hw-18-2/blob/main/18_2_2_2_1.png)
 
 Скриншоты тестовых событий из каналов нотификаций.
 
-![2_2_2](https://github.com/expgt/net-fops-hw-16-1/blob/main/18_2_2_2_2.png)
+![2_2_2](https://github.com/expgt/net-fops-hw-18-2/blob/main/18_2_2_2_2.png)
