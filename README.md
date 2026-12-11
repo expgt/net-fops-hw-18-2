@@ -93,7 +93,7 @@ node_filesystem_avail_bytes{mountpoint="/", fstype!~"tmpfs|fuse.lxcfs|squashfs|v
 
 Конфигурации, скрипты, манифесты, которые были использованы в процессе.
 
-[monitoring_config](https://github.com/expgt/net-fops-hw-16-1/blob/main/monitoring)
+[monitoring_config](https://github.com/expgt/net-fops-hw-18-2/blob/main/monitoring)
 
 Скриншот итоговой Dashboard.
 
